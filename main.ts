@@ -11,6 +11,9 @@ import { join } from "node:path";
 const ENTRY =
   "Sorry I'm late — I kept arriving on time in a time loop, so I had to wait for myself to leave before I could walk in.";
 
+// The premise inverted: being too punctual is what makes you late,
+// and the payoff lands at the very end — waiting for myself to leave.
+
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, "entry.txt"), ENTRY, "utf8");
